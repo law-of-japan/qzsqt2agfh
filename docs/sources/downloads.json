@@ -117,5 +117,19 @@
     "retrieved": "2026-12-25",
     "sha256": "98883c93e3b03130837638f650e841447ede4111c65d56ab0a5d12326fd79d69",
     "size": 122825
+  },
+  {
+    "file": "ndl-hourei-0000038621-2026-12-26.html",
+    "url": "https://hourei.ndl.go.jp/simple/detail?lawId=0000038621",
+    "retrieved": "2026-12-26",
+    "sha256": "bb68a924e54dea28729d1b39e61d3ac1257543d44c5123bd899dc20b3818155f",
+    "size": 53995
+  },
+  {
+    "file": "egov-law-revisions-322AC0000000003-2026-12-26.json",
+    "url": "https://laws.e-gov.go.jp/api/2/law_revisions/322AC0000000003",
+    "retrieved": "2026-12-26",
+    "sha256": "dda574b9031ac5d9f12a3714e1c15c2d6328cc49c950e4d75f1aeec4b6d740c0",
+    "size": 3867
   }
 ]

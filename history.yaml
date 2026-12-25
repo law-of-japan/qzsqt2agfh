@@ -45,6 +45,16 @@ sources:
   uri: https://www.kanpo.go.jp/old/20260724/20260724g00164/pdf/20260724g001640008.pdf
   glyphPreservation: preserved
   fixed: sha256:7520c547c941f601fbfb9bf143ef4cfd306b5cbec9258ddafd42d2765e5be553 application/pdf 8頁; sha256:98883c93e3b03130837638f650e841447ede4111c65d56ab0a5d12326fd79d69 application/pdf 9頁
+- id: ndl-hourei
+  kind: index
+  title: 国立国会図書館 日本法令索引 皇室典範（昭和22年法律第3号）の法令沿革（令和8年10月1日現在の法令データ。2026年12月26日閲覧）
+  uri: https://hourei.ndl.go.jp/simple/detail?lawId=0000038621
+  fixed: docs/sources/ndl-hourei-0000038621-2026-12-26.html SHA-256 bb68a924e54dea28729d1b39e61d3ac1257543d44c5123bd899dc20b3818155f
+- id: egov-revisions
+  kind: egov
+  title: e-Gov法令API v2 法令履歴一覧 322AC0000000003（2026年12月26日取得）
+  uri: https://laws.e-gov.go.jp/api/2/law_revisions/322AC0000000003
+  fixed: docs/sources/egov-law-revisions-322AC0000000003-2026-12-26.json SHA-256 dda574b9031ac5d9f12a3714e1c15c2d6328cc49c950e4d75f1aeec4b6d740c0
 relations:
 - id: rel-s24-134
   type: amends
@@ -548,4 +558,14 @@ revisions:
     glyphNotes: versions/m6c3atnf/glyphs.yaml
   status: active
 coverage:
-  state: unconfirmed
+  state: confirmed
+  surveyed:
+  - text: 日本法令索引の法令沿革は、本法の改正として3件（昭和24年法律第134号第一条、平成29年法律第63号附則第三条、令和8年法律第66号第一条）を挙げ、効力を有効とし、廃止・失効の記録はない。収録した関係の3件と一つずつ一致する。
+    evidence:
+    - source: ndl-hourei
+      locator: 1. 法令・法案の基本情報（効力）、2. 法令沿革（3件）
+  - text: e-Gov法令APIの法令履歴も同じ3件の改正だけを挙げ、公布日と、本法の改正規定の施行日（1949年6月1日、2019年4月30日、2026年10月24日）は収録した関係と一致する。現行の版は令和8年法律第66号による改正（2026年10月24日施行）で、未施行の改正はない。平成29年と令和8年の改正には、改正法の公布の日を施行日とする履歴もあるが、公布の日に施行された規定（平成29年法律第63号第一条、附則第一条第二項、第二条、第八条及び第九条、令和8年法律第66号附則第五条及び第七条）は本法の本文を改めないので、版を設けていない。
+    evidence:
+    - source: egov-revisions
+      locator: revisions（5件）
+  - text: 各改正の本文・公布日・施行日は官報で確かめた。本文を改めずに本法の特例を定める規定（天皇の退位等に関する皇室典範特例法の本則等）は、本法の改正ではないので収録の対象外である。
