@@ -89,5 +89,19 @@
     "retrieved": "2026-12-25",
     "sha256": "e14b29284d10c7e3f7711905f114ca2dd96ac81ea1d398b0a58b9f4b7055e3f1",
     "size": 3613550
+  },
+  {
+    "file": "kanpo-20170616-g128-36.pdf",
+    "url": "https://www.kanpo.go.jp/old/20170616/20170616g00128/pdf/20170616g001280036.pdf",
+    "retrieved": "2026-11-26",
+    "sha256": "27dbba2c9b6d66198bbbd415aa8962c152ff5f83fa59575ca065c78fbc3ece2c",
+    "size": 124209
+  },
+  {
+    "file": "kanpo-20171213-h7163-1.pdf",
+    "url": "https://www.kanpo.go.jp/old/20171213/20171213h07163/pdf/20171213h071630001.pdf",
+    "retrieved": "2026-11-26",
+    "sha256": "30ff9de8ff7b41d7bba84af7b499aae14594f1ebb17c567404384861def25afe",
+    "size": 147751
   }
 ]
