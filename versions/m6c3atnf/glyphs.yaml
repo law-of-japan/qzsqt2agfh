@@ -1,0 +1,295 @@
+schemaVersion: loj-glyphs/v1alpha2
+revision: m6c3atnf
+notes:
+- id: g1
+  node: qzsqt2agfh/main/article/3/paragraph/1
+  offset: 4
+  recorded: 精
+  kind: ambiguous
+  candidates:
+  - 精
+  - 精
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第3条第1項
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g2
+  node: qzsqt2agfh/main/article/3/paragraph/1
+  offset: 5
+  recorded: 神
+  kind: selected
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第3条第1項
+  verification:
+    state: confirmed
+- id: g3
+  node: qzsqt2agfh/main/article/11/paragraph/1
+  offset: 1
+  recorded: 齢
+  kind: ambiguous
+  candidates:
+  - 齢
+  - 齡
+  basis: otherSource
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第11条第1項
+  - source: goshomei
+    locator: 4コマ 第11条第1項
+  verification:
+    state: unverified
+    reason: 官報の画像ではどちらの字か決められない。御署名原本の画像も左の部分がつぶれているが、下の中央に縦画が一本見えるので、齢と判断した
+- id: g8
+  node: qzsqt2agfh/main/article/14/paragraph/1
+  offset: 19
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第14条第1項
+  verification:
+    state: confirmed
+- id: g9
+  node: qzsqt2agfh/main/article/14/paragraph/2
+  offset: 3
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第14条第2項
+  verification:
+    state: confirmed
+- id: g11
+  node: qzsqt2agfh/main/article/15/paragraph/1
+  offset: 5
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第15条第1項
+  verification:
+    state: confirmed
+- id: g12
+  node: qzsqt2agfh/main/article/16/paragraph/2
+  offset: 4
+  recorded: 精
+  kind: ambiguous
+  candidates:
+  - 精
+  - 精
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第16条第2項
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g13
+  node: qzsqt2agfh/main/article/16/paragraph/2
+  offset: 5
+  recorded: 神
+  kind: selected
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第16条第2項
+  verification:
+    state: confirmed
+- id: g14
+  node: qzsqt2agfh/main/article/18/paragraph/1
+  offset: 15
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第18条第1項
+  verification:
+    state: confirmed
+- id: g15
+  node: qzsqt2agfh/main/article/18/paragraph/1
+  offset: 18
+  recorded: 精
+  kind: ambiguous
+  candidates:
+  - 精
+  - 精
+  basis: unifiedDefault
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第18条第1項
+  verification:
+    state: unverified
+    reason: 画像の解像度では互換漢字の字形かどうかを決められないため、統合漢字を置いた
+- id: g16
+  node: qzsqt2agfh/main/article/18/paragraph/1
+  offset: 19
+  recorded: 神
+  kind: selected
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第18条第1項
+  verification:
+    state: confirmed
+- id: g17
+  node: qzsqt2agfh/main/article/19/paragraph/1
+  offset: 11
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第19条第1項
+  verification:
+    state: confirmed
+- id: g18
+  node: qzsqt2agfh/main/article/19/paragraph/1
+  offset: 114
+  recorded: 讓
+  kind: ambiguous
+  candidates:
+  - 讓
+  - 譲
+  basis: otherSource
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第19条第1項
+  - source: goshomei
+    locator: 6コマ 第19条第1項
+  verification:
+    state: confirmed
+- id: g19
+  node: qzsqt2agfh/main/chapter/4
+  field: display
+  offset: 13
+  recorded: 礼
+  kind: variance
+  candidates:
+  - 礼
+  - 礼
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第4章の章名
+  - source: goshomei
+    locator: 6コマ 第4章の章名
+  verification:
+    state: confirmed
+- id: g20
+  node: qzsqt2agfh/main/chapter/4
+  field: display
+  offset: 18
+  recorded: 礼
+  kind: variance
+  candidates:
+  - 礼
+  - 礼
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第4章の章名
+  - source: goshomei
+    locator: 6コマ 第4章の章名
+  verification:
+    state: confirmed
+- id: g21
+  node: qzsqt2agfh/main/article/24/paragraph/1
+  offset: 16
+  recorded: 礼
+  kind: variance
+  candidates:
+  - 礼
+  - 礼
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第24条第1項
+  - source: goshomei
+    locator: 6コマ 第24条第1項
+  verification:
+    state: confirmed
+- id: g22
+  node: qzsqt2agfh/main/article/25/paragraph/1
+  offset: 13
+  recorded: 礼
+  kind: variance
+  candidates:
+  - 礼
+  - 礼
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第25条第1項
+  - source: goshomei
+    locator: 6コマ 第25条第1項
+  verification:
+    state: confirmed
+- id: g23
+  node: qzsqt2agfh/main/article/26/paragraph/1
+  offset: 25
+  recorded: 錄
+  kind: ambiguous
+  candidates:
+  - 錄
+  - 録
+  basis: otherSource
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第26条第1項
+  - source: goshomei
+    locator: 6コマ 第26条第1項
+  verification:
+    state: confirmed
+- id: g24
+  node: qzsqt2agfh/main/article/27/paragraph/1
+  offset: 60
+  recorded: 錄
+  kind: ambiguous
+  candidates:
+  - 錄
+  - 録
+  basis: otherSource
+  evidence:
+  - source: kanpo-19470116
+    locator: 1コマ 61頁 第27条第1項
+  - source: goshomei
+    locator: 6コマ 第27条第1項
+  verification:
+    state: confirmed
+- id: g25
+  node: qzsqt2agfh/main/article/30/paragraph/5
+  offset: 41
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo-19470116
+    locator: 2コマ 62頁 第30条第5項
+  verification:
+    state: confirmed
+- id: g26
+  node: qzsqt2agfh/main/article/31/paragraph/1
+  offset: 49
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo-19470116
+    locator: 2コマ 62頁 第31条第1項
+  verification:
+    state: confirmed
+- id: g27
+  node: qzsqt2agfh/main/article/31/paragraph/1
+  offset: 82
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo-19470116
+    locator: 2コマ 62頁 第31条第1項
+  verification:
+    state: confirmed
+- id: g28
+  node: qzsqt2agfh/supplement/original/paragraph/2
+  offset: 43
+  recorded: 者
+  kind: selected
+  evidence:
+  - source: kanpo-19470116
+    locator: 2コマ 62頁 附則第2項
+  verification:
+    state: confirmed
