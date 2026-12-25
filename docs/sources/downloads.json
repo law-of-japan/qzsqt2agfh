@@ -68,5 +68,26 @@
     "retrieved": "2026-12-26",
     "sha256": "d7773ff794b0bcc4cad33b3e48467a01871d13a0edf7c65e6ec7d8cd52b5b044",
     "size": 151421
+  },
+  {
+    "file": "kanpo-19490531-10.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2963253/R0000010/full/full/0/default.jpg",
+    "retrieved": "2026-12-25",
+    "sha256": "c64414a72c73b0ad720731bad2df07584b3d73925a06827b18d339ef66266952",
+    "size": 3981994
+  },
+  {
+    "file": "kanpo-19490531-16.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2963253/R0000016/full/full/0/default.jpg",
+    "retrieved": "2026-12-25",
+    "sha256": "8de5d147e59660d573beccc76434e86c7a662f269cc64bebc4a79fdf17adee7f",
+    "size": 3590501
+  },
+  {
+    "file": "kanpo-19490531-17.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2963253/R0000017/full/full/0/default.jpg",
+    "retrieved": "2026-12-25",
+    "sha256": "e14b29284d10c7e3f7711905f114ca2dd96ac81ea1d398b0a58b9f4b7055e3f1",
+    "size": 3613550
   }
 ]
