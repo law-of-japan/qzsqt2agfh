@@ -1,0 +1,16 @@
+schemaVersion: loj/v1alpha3
+law:
+  id: qzsqt2agfh
+  title: 皇室典範
+  type: act
+  number: 法律第三号
+  promulgatedAt: '1947-01-16'
+  language: ja
+supplements:
+- key: original
+  title: 附　則
+documents:
+- path: main.md
+  parent: main
+- path: supplement.md
+  parent: supplement/original

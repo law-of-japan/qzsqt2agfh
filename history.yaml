@@ -21,7 +21,53 @@ sources:
   uri: https://www.digital.archives.go.jp/file/680952
   glyphPreservation: preserved
   fixed: sha256:a8847bf765ff5c06f37b97381ed33e963fe7f70b6a37d0fb0ae04d04e7d25688 image/jpeg 4コマ; sha256:fdef129659314755895c31a11e72a29471d3b259a55a66838475a340f39dde02 image/jpeg 6コマ; sha256:ada1dbe02da1201e92a4cdee82f6ea9756572ea15cfa1c1422f41ba62983f295 image/jpeg 4コマの一部（第11条）; sha256:fde3c30b0c9490fe409a617719016e8b941ce5ab94e045573c2dd954aa3af262 image/jpeg 6コマの一部（第19条）; sha256:d7773ff794b0bcc4cad33b3e48467a01871d13a0edf7c65e6ec7d8cd52b5b044 image/jpeg 6コマの一部（第26条・第27条）
-relations: []
+- id: kanpo-19490531
+  kind: promulgation
+  title: 官報 号外第56号 昭和24年5月31日（国立国会図書館デジタルコレクション pid/2963253）
+  uri: https://dl.ndl.go.jp/pid/2963253/1/16
+  glyphPreservation: preserved
+  fixed: sha256:c64414a72c73b0ad720731bad2df07584b3d73925a06827b18d339ef66266952 image/jpeg 10コマ; sha256:8de5d147e59660d573beccc76434e86c7a662f269cc64bebc4a79fdf17adee7f image/jpeg 16コマ; sha256:e14b29284d10c7e3f7711905f114ca2dd96ac81ea1d398b0a58b9f4b7055e3f1 image/jpeg 17コマ
+relations:
+- id: rel-s24-134
+  type: amends
+  from:
+    id: w3w5gbrkab
+    label: 総理府設置法の制定等に伴う関係法令の整理等に関する法律（昭和二十四年法律第百三十四号）
+  promulgated:
+    state: date
+    value: '1949-05-31'
+    raw: 昭和二十四年五月三十一日
+    precision: day
+    evidence:
+    - source: kanpo-19490531
+      locator: 10コマ 1頁 官報の発行日、16コマ 12頁 公布文の日付
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-19490531
+    locator: 16コマ 12頁 第1条
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 第二十八條第二項及び第三十條第六項中「宮內府」を「宮內廳」に改める。
+    effective:
+      state: date
+      value: '1949-06-01'
+      raw: この法律は、昭和二十四年六月一日から施行する。
+      precision: day
+      evidence:
+      - source: kanpo-19490531
+        locator: 17コマ 14頁 附則第1項
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-19490531
+      locator: 16コマ 12頁 第1条
+    verification:
+      state: confirmed
 revisions:
 - id: gcczzq4m
   label: 制定時
@@ -74,6 +120,38 @@ revisions:
       state: unsurveyed
       reason: 官報正誤は未調査
     glyphNotes: versions/gcczzq4m/glyphs.yaml
+  status: active
+- id: se0vma4c
+  label: 昭和24年法律第134号による改正後
+  basedOn: gcczzq4m
+  basis:
+  - relation: rel-s24-134
+    items:
+    - i1
+  effective:
+    state: date
+    value: '1949-06-01'
+    raw: この法律は、昭和二十四年六月一日から施行する。
+    precision: day
+    evidence:
+    - source: kanpo-19490531
+      locator: 17コマ 14頁 附則第1項
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo-19470116
+      locator: 1コマ 61頁 〜 2コマ 62頁 法律第三号
+    - source: kanpo-19490531
+      locator: 16コマ 12頁 第1条
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/se0vma4c/glyphs.yaml
   status: active
 coverage:
   state: unconfirmed
