@@ -1,0 +1,79 @@
+schemaVersion: loj-history/v1alpha1
+record:
+  id: qzsqt2agfh
+  label: 皇室典範（昭和二十二年法律第三号）
+sources:
+- id: kanpo-19470116
+  kind: promulgation
+  title: 官報 第6000号 昭和22年1月16日（国立国会図書館デジタルコレクション pid/2962514）
+  uri: https://dl.ndl.go.jp/pid/2962514/1/1
+  glyphPreservation: preserved
+  fixed: sha256:1ff11f002a4e2755de3fedf1c23368b6284f344c6a9188c5ed1237e7bdcb04d3 image/jpeg 1コマ; sha256:dcc2a5bbc163a9e26f52486e9f105aa47c8af67fae92693aaf46dae4d93790eb image/jpeg 2コマ
+- id: kanpo-19461103
+  kind: promulgation
+  title: 官報 号外 昭和21年11月3日 日本国憲法（国立国会図書館デジタルコレクション pid/2962456）
+  uri: https://dl.ndl.go.jp/pid/2962456/1/2
+  glyphPreservation: preserved
+  fixed: sha256:490ad17ca0b8384645f1d7636b7ed238d3b76100c7d064cecfd329a90538b50c image/jpeg 1コマ; sha256:123e37df66c8bf1dd0cbb94423bef86a6b40865a11438e2b91b3b341edcc048d image/jpeg 2コマ; sha256:4c3036ef56794bcac27fc27636a76b8a8908382d24f9c58869013cdee0242d6a image/jpeg 11コマ
+- id: goshomei
+  kind: other
+  title: 皇室典範・御署名原本・昭和二十二年・法律第三号（国立公文書館 御30199100）
+  uri: https://www.digital.archives.go.jp/file/680952
+  glyphPreservation: preserved
+  fixed: sha256:a8847bf765ff5c06f37b97381ed33e963fe7f70b6a37d0fb0ae04d04e7d25688 image/jpeg 4コマ; sha256:fdef129659314755895c31a11e72a29471d3b259a55a66838475a340f39dde02 image/jpeg 6コマ; sha256:ada1dbe02da1201e92a4cdee82f6ea9756572ea15cfa1c1422f41ba62983f295 image/jpeg 4コマの一部（第11条）; sha256:fde3c30b0c9490fe409a617719016e8b941ce5ab94e045573c2dd954aa3af262 image/jpeg 6コマの一部（第19条）; sha256:d7773ff794b0bcc4cad33b3e48467a01871d13a0edf7c65e6ec7d8cd52b5b044 image/jpeg 6コマの一部（第26条・第27条）
+relations: []
+revisions:
+- id: gcczzq4m
+  label: 制定時
+  origin: enactment
+  effective:
+    state: derived
+    raw: この法律は、日本國憲法施行の日から、これを施行する。
+    rule: 日本國憲法施行の日から、これを施行する。
+    calc:
+      op: sameDay
+    base:
+      state: derived
+      raw: この憲法は、公布の日から起算して六箇月を經過した日から、これを施行する。
+      rule: 公布の日から起算して六箇月を經過した日から、これを施行する。
+      calc:
+        op: afterElapsed
+        unit: month
+        count: 6
+      base:
+        state: date
+        value: '1946-11-03'
+        raw: 昭和二十一年十一月三日
+        precision: day
+        evidence:
+        - source: kanpo-19461103
+          locator: 1コマ 官報の発行日、2コマ 上諭の日付
+        verification:
+          state: confirmed
+      value: '1947-05-03'
+      evidence:
+      - source: kanpo-19461103
+        locator: 11コマ 日本国憲法第100条第1項
+      verification:
+        state: confirmed
+    value: '1947-05-03'
+    evidence:
+    - source: kanpo-19470116
+      locator: 2コマ 62頁 附則第1項
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo-19470116
+      locator: 1コマ 61頁 〜 2コマ 62頁 法律第三号
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/gcczzq4m/glyphs.yaml
+  status: active
+coverage:
+  state: unconfirmed

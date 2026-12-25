@@ -1,0 +1,72 @@
+[
+  {
+    "file": "kanpo-19470116-1.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962514/R0000001/full/full/0/default.jpg",
+    "retrieved": "2026-12-25",
+    "sha256": "1ff11f002a4e2755de3fedf1c23368b6284f344c6a9188c5ed1237e7bdcb04d3",
+    "size": 2515027
+  },
+  {
+    "file": "kanpo-19470116-2.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962514/R0000002/full/full/0/default.jpg",
+    "retrieved": "2026-12-25",
+    "sha256": "dcc2a5bbc163a9e26f52486e9f105aa47c8af67fae92693aaf46dae4d93790eb",
+    "size": 3534772
+  },
+  {
+    "file": "kanpo-19461103-1.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962456/R0000001/full/full/0/default.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "490ad17ca0b8384645f1d7636b7ed238d3b76100c7d064cecfd329a90538b50c",
+    "size": 2320233
+  },
+  {
+    "file": "kanpo-19461103-2.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962456/R0000002/full/full/0/default.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "123e37df66c8bf1dd0cbb94423bef86a6b40865a11438e2b91b3b341edcc048d",
+    "size": 2548025
+  },
+  {
+    "file": "kanpo-19461103-11.jpg",
+    "url": "https://dl.ndl.go.jp/api/iiif/2962456/R0000011/full/full/0/default.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "4c3036ef56794bcac27fc27636a76b8a8908382d24f9c58869013cdee0242d6a",
+    "size": 2375541
+  },
+  {
+    "file": "goshomei-1947-4.jpg",
+    "url": "https://www.digital.archives.go.jp/api/content/item/da12/C102163068800/iiif/035000144498.jp2/full/max/0/native.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "a8847bf765ff5c06f37b97381ed33e963fe7f70b6a37d0fb0ae04d04e7d25688",
+    "size": 1107396
+  },
+  {
+    "file": "goshomei-1947-6.jpg",
+    "url": "https://www.digital.archives.go.jp/api/content/item/da12/C102163069000/iiif/035200144500.jp2/full/max/0/native.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "fdef129659314755895c31a11e72a29471d3b259a55a66838475a340f39dde02",
+    "size": 1109818
+  },
+  {
+    "file": "goshomei-1947-4-art11.jpg",
+    "url": "https://www.digital.archives.go.jp/api/content/item/da12/C102163068800/iiif/035000144498.jp2/2100,900,350,1300/max/0/native.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "ada1dbe02da1201e92a4cdee82f6ea9756572ea15cfa1c1422f41ba62983f295",
+    "size": 67013
+  },
+  {
+    "file": "goshomei-1947-6-art19.jpg",
+    "url": "https://www.digital.archives.go.jp/api/content/item/da12/C102163069000/iiif/035200144500.jp2/4000,3000,400,1100/max/0/native.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "fde3c30b0c9490fe409a617719016e8b941ce5ab94e045573c2dd954aa3af262",
+    "size": 78754
+  },
+  {
+    "file": "goshomei-1947-6-art26-27.jpg",
+    "url": "https://www.digital.archives.go.jp/api/content/item/da12/C102163069000/iiif/035200144500.jp2/1400,2300,650,1700/max/0/native.jpg",
+    "retrieved": "2026-12-26",
+    "sha256": "d7773ff794b0bcc4cad33b3e48467a01871d13a0edf7c65e6ec7d8cd52b5b044",
+    "size": 151421
+  }
+]
