@@ -27,6 +27,18 @@ sources:
   uri: https://dl.ndl.go.jp/pid/2963253/1/16
   glyphPreservation: preserved
   fixed: sha256:c64414a72c73b0ad720731bad2df07584b3d73925a06827b18d339ef66266952 image/jpeg 10コマ; sha256:8de5d147e59660d573beccc76434e86c7a662f269cc64bebc4a79fdf17adee7f image/jpeg 16コマ; sha256:e14b29284d10c7e3f7711905f114ca2dd96ac81ea1d398b0a58b9f4b7055e3f1 image/jpeg 17コマ
+- id: kanpo-20170616
+  kind: promulgation
+  title: 官報 号外第128号 平成29年6月16日 36頁（内閣府の官報サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20170616/20170616g00128/pdf/20170616g001280036.pdf
+  glyphPreservation: preserved
+  fixed: sha256:27dbba2c9b6d66198bbbd415aa8962c152ff5f83fa59575ca065c78fbc3ece2c application/pdf 36頁
+- id: kanpo-20171213
+  kind: promulgation
+  title: 官報 第7163号 平成29年12月13日 1頁（内閣府の官報サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20171213/20171213h07163/pdf/20171213h071630001.pdf
+  glyphPreservation: preserved
+  fixed: sha256:30ff9de8ff7b41d7bba84af7b499aae14594f1ebb17c567404384861def25afe application/pdf 1頁
 relations:
 - id: rel-s24-134
   type: amends
@@ -66,6 +78,58 @@ relations:
     evidence:
     - source: kanpo-19490531
       locator: 16コマ 12頁 第1条
+    verification:
+      state: confirmed
+- id: rel-h29-63
+  type: amends
+  from:
+    id: 20170616-law-63
+    label: 天皇の退位等に関する皇室典範特例法（平成二十九年法律第六十三号）
+  promulgated:
+    state: date
+    value: '2017-06-16'
+    raw: 平成二十九年六月十六日
+    precision: day
+    evidence:
+    - source: kanpo-20170616
+      locator: 36頁 官報の発行日
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-20170616
+    locator: 36頁 附則第三条
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 附則に次の一項を加える。
+    effective:
+      state: date
+      value: '2019-04-30'
+      raw: 平成三十一年四月三十日
+      precision: day
+      delegation:
+        raw: この法律は、公布の日から起算して三年を超えない範囲内において政令で定める日から施行する。
+        evidence:
+        - source: kanpo-20170616
+          locator: 36頁 附則第一条第一項本文
+      determinedBy:
+        record:
+          id: m8gga517xr
+          label: 天皇の退位等に関する皇室典範特例法の施行期日を定める政令（平成二十九年政令第三百二号）
+        evidence:
+        - source: kanpo-20171213
+          locator: 1頁 政令第三百二号
+      evidence:
+      - source: kanpo-20171213
+        locator: 1頁 政令第三百二号
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-20170616
+      locator: 36頁 附則第三条
     verification:
       state: confirmed
 revisions:
@@ -152,6 +216,52 @@ revisions:
       state: unsurveyed
       reason: 官報正誤は未調査
     glyphNotes: versions/se0vma4c/glyphs.yaml
+  status: active
+- id: gwr9arfj
+  label: 平成29年法律第63号による改正後
+  basedOn: se0vma4c
+  basis:
+  - relation: rel-h29-63
+    items:
+    - i1
+  effective:
+    state: date
+    value: '2019-04-30'
+    raw: 平成三十一年四月三十日
+    precision: day
+    delegation:
+      raw: この法律は、公布の日から起算して三年を超えない範囲内において政令で定める日から施行する。
+      evidence:
+      - source: kanpo-20170616
+        locator: 36頁 附則第一条第一項本文
+    determinedBy:
+      record:
+        id: m8gga517xr
+        label: 天皇の退位等に関する皇室典範特例法の施行期日を定める政令（平成二十九年政令第三百二号）
+      evidence:
+      - source: kanpo-20171213
+        locator: 1頁 政令第三百二号
+    evidence:
+    - source: kanpo-20171213
+      locator: 1頁 政令第三百二号
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: kanpo-19470116
+      locator: 1コマ 61頁 〜 2コマ 62頁 法律第三号
+    - source: kanpo-19490531
+      locator: 16コマ 12頁 第1条
+    - source: kanpo-20170616
+      locator: 36頁 附則第三条
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/gwr9arfj/glyphs.yaml
   status: active
 coverage:
   state: unconfirmed
