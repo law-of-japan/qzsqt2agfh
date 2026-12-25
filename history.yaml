@@ -39,6 +39,12 @@ sources:
   uri: https://www.kanpo.go.jp/old/20171213/20171213h07163/pdf/20171213h071630001.pdf
   glyphPreservation: preserved
   fixed: sha256:30ff9de8ff7b41d7bba84af7b499aae14594f1ebb17c567404384861def25afe application/pdf 1頁
+- id: kanpo-20260724
+  kind: promulgation
+  title: 官報 号外第164号 令和8年7月24日 8・9頁（内閣府の官報発行サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20260724/20260724g00164/pdf/20260724g001640008.pdf
+  glyphPreservation: preserved
+  fixed: sha256:7520c547c941f601fbfb9bf143ef4cfd306b5cbec9258ddafd42d2765e5be553 application/pdf 8頁; sha256:98883c93e3b03130837638f650e841447ede4111c65d56ab0a5d12326fd79d69 application/pdf 9頁
 relations:
 - id: rel-s24-134
   type: amends
@@ -130,6 +136,220 @@ relations:
     evidence:
     - source: kanpo-20170616
       locator: 36頁 附則第三条
+    verification:
+      state: confirmed
+- id: rel-r8-66
+  type: amends
+  from:
+    id: 65rk8fk2p8
+    label: 皇室典範等の一部を改正する法律（令和八年法律第六十六号）
+  promulgated:
+    state: date
+    value: '2026-07-24'
+    raw: 令和八年七月二十四日
+    precision: day
+    evidence:
+    - source: kanpo-20260724
+      locator: 8頁 公布文の日付
+    verification:
+      state: confirmed
+  evidence:
+  - source: kanpo-20260724
+    locator: 8頁 第一条
+  verification:
+    state: confirmed
+  status: active
+  items:
+  - id: i1
+    scope:
+      text: 第九条中「皇族は」の下に「、第三十八条第一項の規定による場合を除き」を加える。
+    effective:
+      state: derived
+      raw: この法律は、公布の日から起算して三月を経過した日から施行する。
+      rule: 公布の日から起算して三月を経過した日から
+      calc:
+        op: afterElapsed
+        unit: month
+        count: 3
+      base:
+        state: date
+        value: '2026-07-24'
+        raw: 令和八年七月二十四日
+        precision: day
+        evidence:
+        - source: kanpo-20260724
+          locator: 8頁 公布文の日付
+        verification:
+          state: confirmed
+      value: '2026-10-24'
+      evidence:
+      - source: kanpo-20260724
+        locator: 9頁 附則第一条本文
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-20260724
+      locator: 8頁 第一条
+    verification:
+      state: confirmed
+  - id: i2
+    scope:
+      text: 第十条中「皇族男子」を「皇族」に改め、同条に次のただし書を加える。
+    effective:
+      state: derived
+      raw: この法律は、公布の日から起算して三月を経過した日から施行する。
+      rule: 公布の日から起算して三月を経過した日から
+      calc:
+        op: afterElapsed
+        unit: month
+        count: 3
+      base:
+        state: date
+        value: '2026-07-24'
+        raw: 令和八年七月二十四日
+        precision: day
+        evidence:
+        - source: kanpo-20260724
+          locator: 8頁 公布文の日付
+        verification:
+          state: confirmed
+      value: '2026-10-24'
+      evidence:
+      - source: kanpo-20260724
+        locator: 9頁 附則第一条本文
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-20260724
+      locator: 8頁 第一条
+    verification:
+      state: confirmed
+  - id: i3
+    scope:
+      text: 第十二条及び第十三条を次のように改める。
+    effective:
+      state: derived
+      raw: この法律は、公布の日から起算して三月を経過した日から施行する。
+      rule: 公布の日から起算して三月を経過した日から
+      calc:
+        op: afterElapsed
+        unit: month
+        count: 3
+      base:
+        state: date
+        value: '2026-07-24'
+        raw: 令和八年七月二十四日
+        precision: day
+        evidence:
+        - source: kanpo-20260724
+          locator: 8頁 公布文の日付
+        verification:
+          state: confirmed
+      value: '2026-10-24'
+      evidence:
+      - source: kanpo-20260724
+        locator: 9頁 附則第一条本文
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-20260724
+      locator: 8頁 第一条
+    verification:
+      state: confirmed
+  - id: i4
+    scope:
+      text: 第十四条第二項中「の外」を「のほか」に改め、同条第三項及び第四項を次のように改める。
+    effective:
+      state: derived
+      raw: この法律は、公布の日から起算して三月を経過した日から施行する。
+      rule: 公布の日から起算して三月を経過した日から
+      calc:
+        op: afterElapsed
+        unit: month
+        count: 3
+      base:
+        state: date
+        value: '2026-07-24'
+        raw: 令和八年七月二十四日
+        precision: day
+        evidence:
+        - source: kanpo-20260724
+          locator: 8頁 公布文の日付
+        verification:
+          state: confirmed
+      value: '2026-10-24'
+      evidence:
+      - source: kanpo-20260724
+        locator: 9頁 附則第一条本文
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-20260724
+      locator: 8頁 第一条
+    verification:
+      state: confirmed
+  - id: i5
+    scope:
+      text: 第十五条中「場合を」を「場合並びに第三十八条第三項の規定による場合を」に改める。
+    effective:
+      state: derived
+      raw: この法律は、公布の日から起算して三月を経過した日から施行する。
+      rule: 公布の日から起算して三月を経過した日から
+      calc:
+        op: afterElapsed
+        unit: month
+        count: 3
+      base:
+        state: date
+        value: '2026-07-24'
+        raw: 令和八年七月二十四日
+        precision: day
+        evidence:
+        - source: kanpo-20260724
+          locator: 8頁 公布文の日付
+        verification:
+          state: confirmed
+      value: '2026-10-24'
+      evidence:
+      - source: kanpo-20260724
+        locator: 9頁 附則第一条本文
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-20260724
+      locator: 8頁 第一条
+    verification:
+      state: confirmed
+  - id: i6
+    scope:
+      text: 本則に次の一章を加える。
+    effective:
+      state: derived
+      raw: この法律は、公布の日から起算して三月を経過した日から施行する。
+      rule: 公布の日から起算して三月を経過した日から
+      calc:
+        op: afterElapsed
+        unit: month
+        count: 3
+      base:
+        state: date
+        value: '2026-07-24'
+        raw: 令和八年七月二十四日
+        precision: day
+        evidence:
+        - source: kanpo-20260724
+          locator: 8頁 公布文の日付
+        verification:
+          state: confirmed
+      value: '2026-10-24'
+      evidence:
+      - source: kanpo-20260724
+        locator: 9頁 附則第一条本文
+      verification:
+        state: confirmed
+    evidence:
+    - source: kanpo-20260724
+      locator: 8頁 第一条
     verification:
       state: confirmed
 revisions:
@@ -262,6 +482,70 @@ revisions:
       state: unsurveyed
       reason: 官報正誤は未調査
     glyphNotes: versions/gwr9arfj/glyphs.yaml
+  status: active
+- id: m6c3atnf
+  label: 令和8年法律第66号による改正後
+  basedOn: gwr9arfj
+  basis:
+  - relation: rel-r8-66
+    items:
+    - i1
+    - i2
+    - i3
+    - i4
+    - i5
+    - i6
+  effective:
+    state: derived
+    raw: この法律は、公布の日から起算して三月を経過した日から施行する。
+    rule: 公布の日から起算して三月を経過した日から
+    calc:
+      op: afterElapsed
+      unit: month
+      count: 3
+    base:
+      state: date
+      value: '2026-07-24'
+      raw: 令和八年七月二十四日
+      precision: day
+      evidence:
+      - source: kanpo-20260724
+        locator: 8頁 公布文の日付
+      verification:
+        state: confirmed
+    value: '2026-10-24'
+    evidence:
+    - source: kanpo-20260724
+      locator: 9頁 附則第一条本文
+    verification:
+      state: confirmed
+  applicability:
+    state: conditions
+    conditions:
+    - scope:
+        text: この法律の施行の際における内親王又は女王（以下「施行時内親王等」という。）が天皇及び皇族以外の男子と婚姻する場合
+      text: この法律の施行の際における内親王又は女王（以下「施行時内親王等」という。）が天皇及び皇族以外の男子と婚姻する場合において、当該施行時内親王等が当該婚姻と同時に皇族の身分を離れようとするときは、皇室典範第十一条第一項の規定にかかわらず、皇室会議の議によることなく、その意思により、皇族の身分を離れることができる。この場合において、当該婚姻については、第一条の規定による改正後の皇室典範（以下「新典範」という。）第十条本文の規定は、適用しない。
+      evidence:
+      - source: kanpo-20260724
+        locator: 9頁 附則第二条
+      verification:
+        state: confirmed
+  text:
+    status: complete
+    sources:
+    - source: kanpo-19470116
+      locator: 1コマ 61頁 〜 2コマ 62頁 法律第三号
+    - source: kanpo-19490531
+      locator: 16コマ 12頁 第1条
+    - source: kanpo-20170616
+      locator: 36頁 附則第三条
+    - source: kanpo-20260724
+      locator: 8頁 第一条
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は未調査
+    glyphNotes: versions/m6c3atnf/glyphs.yaml
   status: active
 coverage:
   state: unconfirmed
